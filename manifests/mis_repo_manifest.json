@@ -236,5 +236,27 @@
   "siblings": {
     "static_ml": "https://github.com/clarity-fintech/moniversive_invariant_static_ML",
     "mis_kernel": "https://github.com/clarity-fintech/CLRTY-MIS-Kernel"
-  }
+  },
+  "commands": {
+    "module": "mis/commands/AsanaMcpTasksCommands.mis",
+    "network_bind": "mis/commands/AsanaMcpTasksNetworkBind.mis",
+    "catalog": "mis/commands/AsanaMcpTasksCommandCatalog.mis",
+    "family": "mcp_connector",
+    "commands": [
+      "cmd_check",
+      "cmd_pack_dispatch",
+      "cmd_connect_network",
+      "cmd_rpc_ping",
+      "cmd_settle_clrty1",
+      "cmd_sync_cherry",
+      "cmd_index_bind",
+      "cmd_tool_list",
+      "cmd_tool_invoke",
+      "cmd_schema_expose",
+      "cmd_guard_boundary"
+    ],
+    "network": "clrty-1",
+    "chain_id": 1202
+  },
+  "updated_at": "2026-07-26T19:07:52.316Z"
 }

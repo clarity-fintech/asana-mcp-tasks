@@ -1,0 +1,41 @@
+{
+  "schema": "clrty.mis_repo_commands/v1",
+  "updated_at": "2026-07-26T19:07:52.316Z",
+  "repo": "asana-mcp-tasks",
+  "github": "https://github.com/clarity-fintech/asana-mcp-tasks",
+  "family": "mcp_connector",
+  "domain": "asana_mcp_tasks",
+  "settlement_network": "clrty-1",
+  "settlement_chain_id": 1202,
+  "compiler_kernel": "misc",
+  "modules": {
+    "commands": "mis/commands/AsanaMcpTasksCommands.mis",
+    "network_bind": "mis/commands/AsanaMcpTasksNetworkBind.mis",
+    "catalog": "mis/commands/AsanaMcpTasksCommandCatalog.mis"
+  },
+  "commands": [
+    "cmd_check",
+    "cmd_pack_dispatch",
+    "cmd_connect_network",
+    "cmd_rpc_ping",
+    "cmd_settle_clrty1",
+    "cmd_sync_cherry",
+    "cmd_index_bind",
+    "cmd_tool_list",
+    "cmd_tool_invoke",
+    "cmd_schema_expose",
+    "cmd_guard_boundary"
+  ],
+  "network": {
+    "rpc": "https://rpc.clarity-fintech.com/",
+    "api": "https://api.clarity-fintech.com/",
+    "explorer": "https://explorer.clarity-fintech.com/",
+    "exchange": "https://exchange.clarity-fintech.com/",
+    "cherry": "84.32.109.227",
+    "language_root": "CLRTY_SUBSTRATE/boot/moniversive_language_root.json",
+    "mesh": "moniversive/framework/StakingPriorityMesh.mis",
+    "router": "moniversive/framework/MisRouter.mis",
+    "command_mesh": "moniversive/framework/ClarityFintechRepoCommandMesh.mis"
+  },
+  "rpc_method": "clrty_getRepoCommands"
+}

@@ -1,0 +1,112 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Repo commands · asana-mcp-tasks · family mcp_connector
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Network: clrty-1 / chain 1202 · RPC rpc.clarity-fintech.com · kernel misc
+
+module AsanaMcpTasksCommands {
+
+  
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant extension_mis: source_extension == mis;
+  invariant no_python_kernel: python_package_code == false;
+  invariant l1_only: foreign_chain_id == @0;
+  invariant network_bound: network_connected == true;
+  invariant rpc_bound: rpc_gateway_bound == true;
+  invariant domain_bound: domain == asana_mcp_tasks;
+  invariant creator_bound: creator == chandler_william_ferguson;
+  invariant repo_bound: repo_clarity_fintech == true;
+
+  // Compile-check via misc kernel
+  outcome cmd_check(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_check_ok == true;
+  }
+
+  // Dispatch pack payload
+  outcome cmd_pack_dispatch(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_pack_dispatch_ok == true;
+  }
+
+  // Connect repo to clrty-1 network
+  outcome cmd_connect_network(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_connect_network_ok == true;
+  }
+
+  // Ping rpc.clarity-fintech.com via mesh
+  outcome cmd_rpc_ping(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_rpc_ping_ok == true;
+  }
+
+  // Settle intent on clrty-1 / 1202
+  outcome cmd_settle_clrty1(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_settle_clrty1_ok == true;
+  }
+
+  // Sync command table to Cherry data plane
+  outcome cmd_sync_cherry(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_sync_cherry_ok == true;
+  }
+
+  // Bind into mis_code_index
+  outcome cmd_index_bind(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_index_bind_ok == true;
+  }
+
+  // List MCP tool catalog
+  outcome cmd_tool_list(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_tool_list_ok == true;
+  }
+
+  // Invoke MCP tool
+  outcome cmd_tool_invoke(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_tool_invoke_ok == true;
+  }
+
+  // Expose tool JSON schema
+  outcome cmd_schema_expose(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_schema_expose_ok == true;
+  }
+
+  // Enforce workspace boundary
+  outcome cmd_guard_boundary(payload: Bytes) {
+    require payload != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+    constraint cmd_guard_boundary_ok == true;
+  }
+}
