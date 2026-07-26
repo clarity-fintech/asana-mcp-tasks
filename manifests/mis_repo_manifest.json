@@ -1,0 +1,240 @@
+{
+  "schema": "clrty.mis_repo/v1",
+  "creator": "Chandler William Ferguson",
+  "org": "clarity-fintech",
+  "repo": "asana-mcp-tasks",
+  "title": "Asana MCP Tasks",
+  "domain": "asana_mcp_tasks",
+  "deep_root": {
+    "language": "moniversive",
+    "dialect": "mis-ml",
+    "extension": ".mis",
+    "language_root": "CLRTY_SUBSTRATE/boot/moniversive_language_root.json",
+    "settlement_network": "clrty-1",
+    "settlement_chain_id": 1202,
+    "letter_hash": "sha256-rolling-typed-letter/v1",
+    "compiler": "bin/misc"
+  },
+  "kernel": "mis/kernel/AsanaMcpTasksKernel.mis",
+  "backlink_index": "mis/backlinks/MisBacklinkIndex.mis",
+  "packs": [
+    {
+      "name": "TaskSync",
+      "slug": "task_sync",
+      "band": "1..=20",
+      "module": "mis/packs/task_sync.mis",
+      "ids": [
+        "task_sync_001",
+        "task_sync_002",
+        "task_sync_003",
+        "task_sync_004",
+        "task_sync_005",
+        "task_sync_006",
+        "task_sync_007",
+        "task_sync_008",
+        "task_sync_009",
+        "task_sync_010",
+        "task_sync_011",
+        "task_sync_012",
+        "task_sync_013",
+        "task_sync_014",
+        "task_sync_015",
+        "task_sync_016",
+        "task_sync_017",
+        "task_sync_018",
+        "task_sync_019",
+        "task_sync_020"
+      ]
+    },
+    {
+      "name": "TeamAlign",
+      "slug": "team_align",
+      "band": "21..=40",
+      "module": "mis/packs/team_align.mis",
+      "ids": [
+        "team_align_021",
+        "team_align_022",
+        "team_align_023",
+        "team_align_024",
+        "team_align_025",
+        "team_align_026",
+        "team_align_027",
+        "team_align_028",
+        "team_align_029",
+        "team_align_030",
+        "team_align_031",
+        "team_align_032",
+        "team_align_033",
+        "team_align_034",
+        "team_align_035",
+        "team_align_036",
+        "team_align_037",
+        "team_align_038",
+        "team_align_039",
+        "team_align_040"
+      ]
+    },
+    {
+      "name": "MilestoneBind",
+      "slug": "milestone_bind",
+      "band": "41..=60",
+      "module": "mis/packs/milestone_bind.mis",
+      "ids": [
+        "milestone_bind_041",
+        "milestone_bind_042",
+        "milestone_bind_043",
+        "milestone_bind_044",
+        "milestone_bind_045",
+        "milestone_bind_046",
+        "milestone_bind_047",
+        "milestone_bind_048",
+        "milestone_bind_049",
+        "milestone_bind_050",
+        "milestone_bind_051",
+        "milestone_bind_052",
+        "milestone_bind_053",
+        "milestone_bind_054",
+        "milestone_bind_055",
+        "milestone_bind_056",
+        "milestone_bind_057",
+        "milestone_bind_058",
+        "milestone_bind_059",
+        "milestone_bind_060"
+      ]
+    },
+    {
+      "name": "WebhookGate",
+      "slug": "webhook_gate",
+      "band": "61..=80",
+      "module": "mis/packs/webhook_gate.mis",
+      "ids": [
+        "webhook_gate_061",
+        "webhook_gate_062",
+        "webhook_gate_063",
+        "webhook_gate_064",
+        "webhook_gate_065",
+        "webhook_gate_066",
+        "webhook_gate_067",
+        "webhook_gate_068",
+        "webhook_gate_069",
+        "webhook_gate_070",
+        "webhook_gate_071",
+        "webhook_gate_072",
+        "webhook_gate_073",
+        "webhook_gate_074",
+        "webhook_gate_075",
+        "webhook_gate_076",
+        "webhook_gate_077",
+        "webhook_gate_078",
+        "webhook_gate_079",
+        "webhook_gate_080"
+      ]
+    },
+    {
+      "name": "CrossFuncSeal",
+      "slug": "cross_func_seal",
+      "band": "81..=100",
+      "module": "mis/packs/cross_func_seal.mis",
+      "ids": [
+        "cross_func_seal_081",
+        "cross_func_seal_082",
+        "cross_func_seal_083",
+        "cross_func_seal_084",
+        "cross_func_seal_085",
+        "cross_func_seal_086",
+        "cross_func_seal_087",
+        "cross_func_seal_088",
+        "cross_func_seal_089",
+        "cross_func_seal_090",
+        "cross_func_seal_091",
+        "cross_func_seal_092",
+        "cross_func_seal_093",
+        "cross_func_seal_094",
+        "cross_func_seal_095",
+        "cross_func_seal_096",
+        "cross_func_seal_097",
+        "cross_func_seal_098",
+        "cross_func_seal_099",
+        "cross_func_seal_100"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "LanguageRoot",
+      "path": "CLRTY_SUBSTRATE/boot/moniversive_language_root.json"
+    },
+    {
+      "name": "MisCodeIndex",
+      "path": "CLRTY_SUBSTRATE/boot/mis_code_index.json"
+    },
+    {
+      "name": "MisEcosystemRepos",
+      "path": "CLRTY_SUBSTRATE/boot/mis_ecosystem_repos_manifest.json"
+    },
+    {
+      "name": "StaticMlCatalog",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_static_ml_invariants.json"
+    },
+    {
+      "name": "MisNativeKernels",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_mis_native_kernels_776_875.json"
+    },
+    {
+      "name": "MisArchitecture",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_mis_architecture_primitives_876_975.json"
+    },
+    {
+      "name": "MisChainIntake",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_mis_chain_intake_976_1025.json"
+    },
+    {
+      "name": "GradientBand",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_gradient_invariants_201_300.json"
+    },
+    {
+      "name": "TickArchitecture",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_tick_architecture.json"
+    },
+    {
+      "name": "TickStakingGradient",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_tick_staking_gradient_propagation.json"
+    },
+    {
+      "name": "ProtocolStructures",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_protocol_structures_100.json"
+    },
+    {
+      "name": "MisKernelActiveOnly",
+      "path": "CLRTY_SUBSTRATE/boot/mis_kernel_active_only.json"
+    },
+    {
+      "name": "MisKernelSource",
+      "path": "moniversive/framework/mis_kernel.mis"
+    },
+    {
+      "name": "MisAllCodeIndex",
+      "path": "moniversive/framework/MisAllCodeIndex.mis"
+    },
+    {
+      "name": "MlKernelRepo",
+      "path": "https://github.com/clarity-fintech/moniversive_invariant_static_ML"
+    },
+    {
+      "name": "ClrtyMisKernelRepo",
+      "path": "https://github.com/clarity-fintech/CLRTY-MIS-Kernel"
+    },
+    {
+      "name": "MiscCompiler",
+      "path": "bin/misc"
+    }
+  ],
+  "clrty1": {
+    "network": "clrty-1",
+    "chain_id": 1202
+  },
+  "siblings": {
+    "static_ml": "https://github.com/clarity-fintech/moniversive_invariant_static_ML",
+    "mis_kernel": "https://github.com/clarity-fintech/CLRTY-MIS-Kernel"
+  }
+}

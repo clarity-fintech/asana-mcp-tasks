@@ -1,0 +1,49 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: Asana MCP Tasks Kernel
+
+module AsanaMcpTasksKernel {
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant extension_mis: source_extension == mis;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant active_kernel_only: active_kernel == misc;
+  invariant no_foreign_kernel: foreign_kernel_active == false;
+  invariant creator_bound: creator == chandler_william_ferguson;
+  invariant domain_bound: domain == asana_mcp_tasks;
+  invariant clrty1_architecture_bound: clrty1_architecture_bound == true;
+  invariant ecosystem_catalog_bound: ecosystem_catalog_bound == true;
+
+  invariant pack_task_sync_flag: pack_task_sync_bound == true;
+  invariant pack_team_align_flag: pack_team_align_bound == true;
+  invariant pack_milestone_bind_flag: pack_milestone_bind_bound == true;
+  invariant pack_webhook_gate_flag: pack_webhook_gate_bound == true;
+  invariant pack_cross_func_seal_flag: pack_cross_func_seal_bound == true;
+
+  outcome assert_kernel_misc() {
+    constraint compiler_kernel == misc;
+    constraint active_kernel == misc;
+  }
+
+  outcome letter_hash(source: Bytes) {
+    require source != @0;
+    constraint letter_root != @0;
+  }
+
+  outcome pack_dispatch(pack_id: Bytes, payload: Bytes) {
+    require pack_id != @0;
+    require payload != @0;
+    constraint pack_executed == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+    constraint settlement_network == clrty_1;
+  }
+}

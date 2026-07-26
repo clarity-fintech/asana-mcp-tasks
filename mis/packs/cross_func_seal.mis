@@ -1,0 +1,168 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: Asana MCP Tasks · CrossFuncSeal
+
+module AsanaMcpTasksCrossFuncSeal {
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant pack_cross_func_seal_bound: pack_bound == true;
+  invariant catalog_backlink: mis_catalog_bound == true;
+
+  invariant cross_func_seal_081: cross_func_seal_081_bound == true;
+  invariant cross_func_seal_082: cross_func_seal_082_bound == true;
+  invariant cross_func_seal_083: cross_func_seal_083_bound == true;
+  invariant cross_func_seal_084: cross_func_seal_084_bound == true;
+  invariant cross_func_seal_085: cross_func_seal_085_bound == true;
+  invariant cross_func_seal_086: cross_func_seal_086_bound == true;
+  invariant cross_func_seal_087: cross_func_seal_087_bound == true;
+  invariant cross_func_seal_088: cross_func_seal_088_bound == true;
+  invariant cross_func_seal_089: cross_func_seal_089_bound == true;
+  invariant cross_func_seal_090: cross_func_seal_090_bound == true;
+  invariant cross_func_seal_091: cross_func_seal_091_bound == true;
+  invariant cross_func_seal_092: cross_func_seal_092_bound == true;
+  invariant cross_func_seal_093: cross_func_seal_093_bound == true;
+  invariant cross_func_seal_094: cross_func_seal_094_bound == true;
+  invariant cross_func_seal_095: cross_func_seal_095_bound == true;
+  invariant cross_func_seal_096: cross_func_seal_096_bound == true;
+  invariant cross_func_seal_097: cross_func_seal_097_bound == true;
+  invariant cross_func_seal_098: cross_func_seal_098_bound == true;
+  invariant cross_func_seal_099: cross_func_seal_099_bound == true;
+  invariant cross_func_seal_100: cross_func_seal_100_bound == true;
+
+  outcome assert_pack(payload: Bytes) {
+    require payload != @0;
+    constraint pack_bound == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_081(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_081_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_082(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_082_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_083(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_083_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_084(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_084_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_085(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_085_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_086(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_086_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_087(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_087_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_088(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_088_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_089(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_089_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_090(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_090_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_091(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_091_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_092(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_092_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_093(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_093_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_094(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_094_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_095(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_095_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_096(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_096_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_097(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_097_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_098(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_098_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_099(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_099_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cross_func_seal_100(payload: Bytes) {
+    require payload != @0;
+    constraint cross_func_seal_100_bound == true;
+    constraint chain_id == 1202;
+  }
+
+}
